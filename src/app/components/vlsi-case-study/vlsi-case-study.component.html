@@ -1,0 +1,226 @@
+<section id="case-study-ekl"
+    class="relative min-h-screen bg-slate-50 py-10 font-sans text-slate-800 pt-3 pb-2 overflow-hidden">
+
+    <div class="absolute inset-0 opacity-[0.2]"
+        style="background-image: linear-gradient(#cbd5e1 1px, transparent 1px), linear-gradient(to right, #cbd5e1 1px, transparent 1px); background-size: 40px 40px;">
+    </div>
+
+    <div
+        class="absolute top-0 right-0 w-[300px] md:w-[500px] h-[300px] md:h-[500px] bg-primary-500/10 rounded-full blur-[80px] md:blur-[100px] pointer-events-none">
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-8 max-w-4xl mx-auto animate-fade-in">
+            <div
+                class="inline-flex items-center gap-2 px-4 py-2 bg-primary-50 border border-primary-200 rounded-full mb-5 hover:bg-primary-100 transition-colors cursor-default shadow-sm">
+                <lucide-icon name="cpu" class="w-5 h-5 text-primary-700"></lucide-icon>
+                <span class="text-primary-800 font-bold text-sm tracking-wide uppercase">VLSI Training Excellence</span>
+            </div>
+
+            <h2 class="text-3xl md:text-5xl font-bold text-slate-900 mb-5">
+                Knowledge Insights in a <span class="text-primary-700">VLSI Training Program</span>
+            </h2>
+
+            <div class="space-y-4 text-lg leading-relaxed text-slate-700 font-medium">
+                <p>
+                    <strong>ekLakshya Innovation Labs Pvt. Ltd.</strong> utilizes Dipstick<sup>&reg;</sup> for all the
+                    <strong>VLSI Training Programs</strong>.
+                </p>
+                <p>
+                    By using Dipstick<sup>&reg;</sup> to track a wide range of technical skills - from Circuit Analysis
+                    to CMOS
+                    Technology - ekLakshya innovation labs ensures that every engineer is truly industry-ready.
+                </p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 xl:grid-cols-2 gap-3 mb-4">
+
+            <div
+                class="bg-white rounded-3xl border border-slate-300 shadow-md flex flex-col h-[500px] xl:h-[600px] overflow-hidden transition-all duration-500 ease-out hover:-translate-y-2 hover:border-primary-500 hover:shadow-xl hover:shadow-primary-500/10 group">
+
+                <div class="bg-slate-50 border-b border-slate-200 px-6 py-4 flex-shrink-0">
+                    <h3
+                        class="flex items-center gap-3 text-xl font-bold text-slate-900 group-hover:text-primary-700 transition-colors duration-500">
+                        <lucide-icon name="list-checks" class="w-6 h-6 text-primary-600"></lucide-icon>
+                        Comprehensive Assessment Record
+                    </h3>
+                </div>
+
+                <div class="flex-1 overflow-x-auto overflow-y-auto custom-scrollbar">
+                    <table class="w-full text-left border-collapse min-w-[500px]">
+                        <thead class="bg-slate-100 text-slate-900 sticky top-0 z-10 backdrop-blur-sm">
+                            <tr>
+                                <th class="py-4 px-6 font-bold text-sm uppercase tracking-wider">Serial #
+                                </th>
+                                <th class="py-4 px-6 font-bold text-sm uppercase tracking-wider w-1/2">
+                                    Test Name</th>
+                                <th class="py-4 px-6 font-bold text-sm uppercase tracking-wider">Avg
+                                    Score</th>
+                                <th class="py-4 px-6 font-bold text-sm uppercase tracking-wider text-left">
+                                    No. of Records</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200">
+                            <tr *ngFor="let mod of trainingModules"
+                                class="hover:bg-slate-50 transition-colors duration-200 group/row">
+                                <td class="py-4 px-6">
+                                    <span class="font-bold text-primary-700 font-mono">{{ mod.id }}</span>
+                                </td>
+                                <td class="py-4 px-6">
+                                    <span
+                                        class="text-slate-800 font-semibold text-sm group-hover/row:text-primary-800 transition-colors">
+                                        {{ mod.name }}
+                                    </span>
+                                </td>
+                                <td class="py-4 px-6">
+                                    <span class="font-bold text-slate-900">{{ mod.score }}</span>
+                                </td>
+                                <td class="py-4 px-6 text-center">
+                                    <span class="text-slate-700 font-bold">{{ mod.records }}</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div
+                class="bg-slate-50 rounded-3xl p-6 border border-slate-300 shadow-md flex flex-col items-center justify-center h-auto xl:h-[600px] transition-all duration-500 ease-out hover:-translate-y-2 hover:border-primary-500 hover:shadow-xl hover:shadow-primary-500/10 group">
+
+                <div class="text-center mb-6 w-full">
+                    <h3
+                        class="flex items-center justify-center gap-3 text-xl font-bold text-slate-900 mb-2 group-hover:text-primary-700 transition-colors duration-500">
+                        <lucide-icon name="bar-chart" class="w-6 h-6 text-primary-600"></lucide-icon>
+                        Topic Wise Analysis
+                    </h3>
+                    <p class="text-slate-600 font-medium text-sm">
+                        Visualizing Mastery Levels!
+                    </p>
+                </div>
+
+                <div class="w-full flex items-center justify-center p-4 bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-inner"
+                    style="aspect-ratio: 3/2;">
+                    <img src="assets/images/introduction-to-vlsi-design.png" alt="Overall VLSI Training"
+                        class="w-full h-full object-contain drop-shadow-md transition-transform duration-500 hover:scale-[1.02]">
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-4 mt-6 text-xs font-bold text-slate-600">
+                    <div class="flex items-center gap-2">
+                        <div class="w-3 h-3 rounded-full bg-green-600 shadow-sm"></div> Strong Proficiency
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <div class="w-3 h-3 rounded-full bg-yellow-400 shadow-sm"></div> Moderate
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <div class="w-3 h-3 rounded-full bg-red-500 shadow-sm"></div> Needs Focus
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div
+            class="bg-white rounded-3xl p-6 md:p-8 border border-slate-300 shadow-md transition-all duration-500 ease-out hover:-translate-y-2 hover:border-primary-500 hover:shadow-xl hover:shadow-primary-500/10">
+
+            <div class="text-center mb-8 md:mb-10">
+                <div
+                    class="inline-flex items-center gap-2 px-3 py-1 bg-primary-50 rounded-full mb-3 border border-primary-100">
+                    <lucide-icon name="activity" class="w-4 h-4 text-primary-700"></lucide-icon>
+                    <span class="text-primary-800 font-bold text-xs uppercase">Question-Level Analytics</span>
+                </div>
+                <h3 class="text-2xl md:text-3xl font-bold text-slate-900">
+                    Theory vs. Practice Analysis
+                </h3>
+                <p class="text-slate-600 mt-2 max-w-2xl mx-auto text-base md:text-lg font-medium">
+                    By tracking the drop in performance between the <strong>Theory of MOSFETs (T11)</strong> and
+                    <strong>Interpretation of the MOSFET characteristics (T12)</strong>, eklakshya Innovations labs uses
+                    the Dipstick<sup>&reg;</sup> analytics to
+                    gauge exactly where the learners understand the theory but
+                    <strong>fail to apply it in practice</strong>.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+                <div class="flex flex-col group/card">
+                    <div
+                        class="bg-slate-50 border border-slate-200 rounded-2xl p-6 mb-4 transition-all duration-500 hover:shadow-lg hover:border-green-400 hover:bg-white hover:-translate-y-1">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <span class="text-xs font-bold text-slate-500 uppercase tracking-wider">Test T11</span>
+                                <h4
+                                    class="text-lg font-bold text-slate-900 group-hover/card:text-yellow-700 transition-colors">
+                                    DP-004 Theory of MOSFETs
+                                </h4>
+                            </div>
+                            <span
+                                class="px-3 py-1 bg-yellow-50 text-yellow-800 font-bold rounded-lg text-sm border border-yellow-200 shadow-sm">
+                                Avg: 74.08%
+                            </span>
+                        </div>
+
+                        <div class="w-full flex justify-center bg-white rounded-xl border border-slate-200 p-2 mb-4 shadow-sm"
+                            style="aspect-ratio: 3/2;">
+                            <img src="assets/images/DP-004-MOSFET.png" alt="DP 004 MOSFET"
+                                class="w-full h-full object-contain rounded-lg">
+                        </div>
+
+                        <div class="flex flex-wrap justify-center gap-4 mt-6 text-xs font-bold text-slate-600">
+                            <div class="flex items-center gap-2">
+                                <div class="w-3 h-3 rounded-full bg-green-600 shadow-sm"></div> Strong Proficiency
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-3 h-3 rounded-full bg-yellow-400 shadow-sm"></div> Moderate
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-3 h-3 rounded-full bg-red-500 shadow-sm"></div> Needs Focus
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col group/card">
+                    <div
+                        class="bg-slate-50 border border-slate-200 rounded-2xl p-6 mb-4 transition-all duration-500 hover:shadow-lg hover:border-red-400 hover:bg-white hover:-translate-y-1">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <span class="text-xs font-bold text-slate-500 uppercase tracking-wider">Test T12</span>
+                                <h4
+                                    class="text-lg font-bold text-slate-900 group-hover/card:text-red-700 transition-colors">
+                                    DP-005 Interpreting MOSFET Characteristics
+                                </h4>
+                            </div>
+                            <span
+                                class="px-3 py-1 bg-red-100 text-red-800 font-bold rounded-lg text-sm border border-red-200 shadow-sm">
+                                Avg: 59.13%
+                            </span>
+                        </div>
+
+                        <div class="w-full flex justify-center bg-white rounded-xl border border-slate-200 p-2 mb-4 shadow-sm"
+                            style="aspect-ratio: 3/2;">
+                            <img src="assets/images/DP-005-MOSFET-Characteristics.png" alt="DP 005 Characteristics"
+                                class="w-full h-full object-contain rounded-lg">
+                        </div>
+
+                        <div class="flex flex-wrap justify-center gap-4 mt-6 text-xs font-bold text-slate-600">
+                            <div class="flex items-center gap-2">
+                                <div class="w-3 h-3 rounded-full bg-green-600 shadow-sm"></div> Strong Proficiency
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-3 h-3 rounded-full bg-yellow-400 shadow-sm"></div> Moderate
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="w-3 h-3 rounded-full bg-red-500 shadow-sm"></div> Needs Focus
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>

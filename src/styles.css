@@ -1,1 +1,312 @@
-/* You can add global styles to this file, and also import other style files */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-sans;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+  }
+
+  @media (max-width: 768px) {
+    html {
+      font-size: 14px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    html {
+      font-size: 12px;
+    }
+  }
+
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 1s ease-in;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .delay-1000 {
+    animation-delay: 1s;
+  }
+}
+
+sup {
+  font-size: 0.6em;
+  vertical-align: top;
+  position: relative;
+  top: -0.2em;
+  line-height: 0;
+}
+
+.animate-fade-in {
+  opacity: 0;
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-500 { animation-delay: 0.5s; }
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+:root{
+  --navbar-height: 75px;
+}
+
+@media (max-width: 768px){
+  :root{
+    --navbar-height:65px;
+  }
+}
+
+@media (max-width: 480px){
+  :root{
+    --navbar-height:55px;
+  }
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+#introduction,
+#learning-challenges,
+#model,
+#reports,
+#case-study,
+#case-study-1,
+#about,
+#contact,
+#analyze,
+#implementation,
+#case-study-ekl,
+#case-study-strategi,
+#faq {
+  scroll-margin-top:calc(var(--navbar-height));
+}
+
+#home{
+  scroll-margin-top:0;
+}
+
+
+
+/* --- "DATA FUSION" BLAST ANIMATION (UPDATED: HIGHER OPACITY) --- */
+
+.animated-bg-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.animated-dot {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  opacity: 0; 
+  transform: translate(-50%, -50%);
+  z-index: 1; 
+  animation-timing-function: ease-in-out;
+}
+
+.animated-dot img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* --- CONFIGURATION (TIME: 20s) --- */
+
+.animated-dot:nth-child(1) { animation: merge-top-left 10s infinite; }
+.animated-dot:nth-child(2) { animation: merge-top-right 10s infinite; }
+.animated-dot:nth-child(3) { animation: merge-bottom-left 10s infinite; }
+.animated-dot:nth-child(4) { animation: merge-bottom-right 10s infinite; }
+.animated-dot:nth-child(5) { 
+  top: 50vh; 
+  left: 50%;
+  z-index: 2;
+  animation: center-blast 10s infinite;
+}
+
+
+/* --- KEYFRAMES (INCREASED VISIBILITY) --- */
+
+/* --- UPDATED KEYFRAMES: BLINKING "LIVE" EFFECT --- */
+
+/* 1. Top Left -> Center (With Blinking) */
+/* --- UPDATED KEYFRAMES: RAPID BLINKING (FAST DATA EFFECT) --- */
+
+/* 1. Top Left -> Center */
+@keyframes merge-top-left {
+  0%    { top: 17%; left: 27%; opacity: 0; transform: traslate(-50%, -50%) rotate(0deg); }
+  
+  /* Rapid Blinking (Every 5-10%) */
+  5%    { opacity: 0.3; } 
+  10%   { opacity: 0.1; }
+  15%   { opacity: 0.3; }
+  20%   { opacity: 0.1; }
+  25%   { opacity: 0.3; }
+  30%   { opacity: 0.1; }
+  35%   { opacity: 0.3; }
+  40%   { opacity: 0.1; }
+  45%   { opacity: 0.3; }
+  50%   { opacity: 0.1; }
+  55%   { opacity: 0.3; }
+  60%   { opacity: 0.1; }
+  65%   { opacity: 0.3; }
+
+  70%   { top: 50vh; left: 50%; opacity: 0.25; transform: translate(-50%, -50%) rotate(360deg); } /* Merge */
+  71%   { opacity: 0; transform: translate(-50%, -50%) rotate(360deg); }
+  99.9% { opacity: 0; top: 50vh; left: 50%;  transform: translate(-50%, -50%) rotate(360deg); }
+  100%  { opacity: 0; top: 15%; left: 20%; transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* 2. Top Right -> Center */
+@keyframes merge-top-right {
+  0%    { top: 17%; left: 73%; opacity: 0; transform: translate(-50%, -50%) rotate(0deg); }
+  
+  /* Rapid Blinking */
+  5%    { opacity: 0.3; } 
+  10%   { opacity: 0.1; }
+  15%   { opacity: 0.3; }
+  20%   { opacity: 0.1; }
+  25%   { opacity: 0.3; }
+  30%   { opacity: 0.1; }
+  35%   { opacity: 0.3; }
+  40%   { opacity: 0.1; }
+  45%   { opacity: 0.3; }
+  50%   { opacity: 0.1; }
+  55%   { opacity: 0.3; }
+  60%   { opacity: 0.1; }
+  65%   { opacity: 0.3; }
+
+  70%   { top: 50vh; left: 50%; opacity: 0.25; transform: translate(-50%, -50%) rotate(360deg); }
+  71%   { opacity: 0; transform: translate(-50%, -50%) rotate(360deg); }
+  99.9% { opacity: 0; top: 50vh; left: 50%; transform: translate(-50%, -50%) rotate(360deg); }
+  100%  { opacity: 0; top: 15%; left: 80%; transform: translate(-50%, -50%) rotate(0deg); }
+}
+
+/* 3. Bottom Left -> Center */
+@keyframes merge-bottom-left {
+  0%    { top: 55%; left: 27%; opacity: 0; transform: translate(-50%, -50%) rotate(0deg); }
+  
+  /* Rapid Blinking */
+  5%    { opacity: 0.3; } 
+  10%   { opacity: 0.1; }
+  15%   { opacity: 0.3; }
+  20%   { opacity: 0.1; }
+  25%   { opacity: 0.3; }
+  30%   { opacity: 0.1; }
+  35%   { opacity: 0.3; }
+  40%   { opacity: 0.1; }
+  45%   { opacity: 0.3; }
+  50%   { opacity: 0.1; }
+  55%   { opacity: 0.3; }
+  60%   { opacity: 0.1; }
+  65%   { opacity: 0.3; }
+
+  70%   { top: 50vh; left: 50%; opacity: 0.25; transform: translate(-50%, -50%) rotate(360deg); }
+  71%   { opacity: 0; transform: translate(-50%, -50%) rotate(360deg); }
+  99.9% { opacity: 0; top: 50vh; left: 50%; transform: translate(-50%, -50%) rotate(360deg); }
+  100%  { opacity: 0; top: 60%; left: 20%; transform: translate(-50%, -50%) rotate(0deg); }
+}
+
+/* 4. Bottom Right -> Center */
+@keyframes merge-bottom-right {
+  0%    { top: 55%; left: 73%; opacity: 0; transform: translate(-50%, -50%) rotate(0deg); }
+  
+  /* Rapid Blinking */
+  5%    { opacity: 0.3; } 
+  10%   { opacity: 0.1; }
+  15%   { opacity: 0.3; }
+  20%   { opacity: 0.1; }
+  25%   { opacity: 0.3; }
+  30%   { opacity: 0.1; }
+  35%   { opacity: 0.3; }
+  40%   { opacity: 0.1; }
+  45%   { opacity: 0.3; }
+  50%   { opacity: 0.1; }
+  55%   { opacity: 0.3; }
+  60%   { opacity: 0.1; }
+  65%   { opacity: 0.3; }
+
+  70%   { top: 50vh; left: 50%; opacity: 0.25; transform: translate(-50%, -50%) rotate(360deg); }
+  71%   { opacity: 0; transform: translate(-50%, -50%) rotate(360deg); }
+  99.9% { opacity: 0; top: 50vh; left: 50%; transform: translate(-50%, -50%) rotate(360deg); }
+  100%  { opacity: 0; top: 60%; left: 80%; transform: translate(-50%, -50%) rotate(0deg); }
+}
+/* --- CENTER BLAST (INCREASED VISIBILITY & GLOW) --- */
+
+/* --- UPDATED CENTER BLAST: WITH RAPID BLINKING --- */
+
+@keyframes center-blast {
+  0%    { transform: translate(-50%, -50%) scale(1) rotate(0deg); opacity: 0; }
+  
+  /* Rapid Blinking (While waiting for corners to merge) */
+  5%    { opacity: 0.3; } 
+  10%   { opacity: 0.1; }
+  15%   { opacity: 0.3; }
+  20%   { opacity: 0.1; }
+  25%   { opacity: 0.3; }
+  30%   { opacity: 0.1; }
+  35%   { opacity: 0.3; }
+  40%   { opacity: 0.1; }
+  45%   { opacity: 0.3; }
+  50%   { opacity: 0.1; }
+  55%   { opacity: 0.3; }
+  60%   { opacity: 0.1; }
+  65%   { transform: translate(-50%, -50%) scale(1) rotate(-360deg); opacity: 0.25; } /* Ready for Blast */
+  
+  /* THE BLAST (75% = Peak Explosion) */
+  75%   { 
+    transform: translate(-50%, -50%) scale(6) rotate(-180deg); 
+    opacity: 0.25; 
+    filter: drop-shadow(0 0 40px rgba(99, 102, 241, 0.6)); 
+  }
+  
+  /* QUICK FADE OUT */
+  95%   { 
+    transform: translate(-50%, -50%) scale(7) rotate(0deg); 
+    opacity: 0; 
+    filter: drop-shadow(0 0 80px rgba(99, 102, 241, 0)); 
+  }
+  
+  /* RESET */
+  100%  { opacity: 0; transform: translate(-50%, -50%) scale(1) rotate(0deg); }
+}

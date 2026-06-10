@@ -1,0 +1,58 @@
+<section id="learning-challenges" class="benefits-section pt-3 pb-4 lg:pb-8 bg-alpha-900 text-white">
+  <div class="w-full max-w-7xl 2xl:max-w-[95%] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+
+      <div class="benefits-left mb-0 lg:mb-0">
+
+        <div
+          class="inline-block px-4 py-2 bg-primary-500/10 backdrop-blur-sm rounded-full mb-4 border border-primary-500/20">
+          <span class="text-primary-300 text-sm font-semibold">Why Dipstick<sup>&reg;</sup> ?</span>
+        </div>
+
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4 leading-tight">
+          Solving Critical
+          <span class="text-secondary-400 block">Learning Challenges</span>
+        </h2>
+
+        <p class="text-lg sm:text-xl text-alpha-300 max-w-2xl leading-relaxed">
+          Traditional assessments focus heavily on evaluation and grading instead of understanding learner knowledge.
+          Dipstick<sup>&reg;</sup> addresses these fundamental issues.
+        </p>
+
+        <div class="mt-8 space-y-4">
+          <div *ngFor="let benefit of challenges"
+            class="flex items-start gap-4 p-5 bg-alpha-800/50 rounded-xl border border-white/5 transition-all duration-300 ease-out hover:translate-x-1 hover:translate-y-1 hover:bg-alpha-800 hover:border-primary-500/30 cursor-pointer">
+
+            <div
+              class="flex-shrink-0 w-8 h-8 bg-primary-600 rounded-md flex items-center justify-center shadow-lg shadow-primary-500/20">
+              <lucide-icon name="check" class="w-5 h-5 text-white"></lucide-icon>
+            </div>
+
+            <div>
+              <h4 class="font-semibold text-white text-lg mb-1">{{ benefit.title }}</h4>
+              <p class="text-alpha-400 leading-relaxed">{{ benefit.text }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hidden lg:flex items-center justify-center">
+        <div class="benefit-visual">
+
+          <!-- <div class="visual-hexagon hex-1" style="animation-delay: 0s;"></div>
+          <div class="visual-hexagon hex-2" style="animation-delay: -1.5s;"></div>
+          <div class="visual-hexagon hex-3" style="animation-delay: -3s;"></div>
+          <div class="visual-hexagon hex-4" style="animation-delay: -4.5s;"></div> -->
+
+          <div class="visual-center animate-pulse-deep">
+            <div class="center-content">
+              <div class="center-text">Dipstick<sup>&reg;</sup></div>
+              <div class="center-text">Certified</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

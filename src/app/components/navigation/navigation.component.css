@@ -1,0 +1,16 @@
+/* Mobile Menu Animation - 0.2s (Fast & Smooth) */
+.mobile-menu-enter {
+  animation: menuSlideDown 0.2s ease-out forwards;
+  transform-origin: top;
+}
+
+@keyframes menuSlideDown {
+  from {
+    opacity: 0;
+    transform: scaleY(0.95) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: scaleY(1) translateY(0);
+  }
+}

@@ -1,0 +1,138 @@
+<section id="implementation" class="py-20 bg-gradient-to-b from-white to-alpha-50 pt-3 pb-0 font-sans">
+  <div class="w-full max-w-7xl 2xl:max-w-[95%] mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-10 animate-fade-in">
+
+      <div class="inline-flex items-center gap-2 px-4 py-2 bg-primary-100 rounded-full mb-6">
+        <lucide-icon name="trending-up" class="w-5 h-5 text-primary-600"></lucide-icon>
+        <span class="text-primary-700 font-bold text-sm tracking-wider uppercase">Implementation</span>
+      </div>
+
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-900 mb-6 leading-tight">
+        How to set up the<br />
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-secondary-500">
+          Dipstick<sup class="text-primary-600 text-2xl md:text-3xl">&reg;</sup> platform
+        </span>
+      </h2>
+
+      <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed font-medium">
+        The Dipstick<sup>&reg;</sup> knowledge measurement, analysis and visualisation platform integrates with your
+        learning management system to create effective reports and insights.
+      </p>
+    </div>
+
+    <div
+      class="bg-gradient-to-br from-slate-800 to-slate-900 rounded-3xl p-6 md:p-8 mb-8 text-white shadow-xl shadow-slate-500/20 border border-slate-700">
+      <h4 class="text-xl md:text-2xl font-bold mb-2">Quality depends on structure</h4>
+      <p class="text-sm md:text-base leading-relaxed opacity-90 text-slate-300">
+        The quality of insights/reports directly depends on the nature of assessments. To make this model work,
+        educational institutions/administrators need to follow a robust structure and process.
+      </p>
+    </div>
+
+    <div class="relative">
+      <div
+        class="absolute left-4 md:left-8 top-0 bottom-0 w-1 bg-gradient-to-b from-primary-500 via-blue-500 to-secondary-500 block rounded-full opacity-30">
+      </div>
+
+      <div class="space-y-3">
+        <div *ngFor="let step of steps; let i = index" class="relative pl-12 md:pl-24"
+          [style.animation-delay]="i * 150 + 'ms'">
+          <div
+            class="absolute -left-0.5 md:left-4 top-1/2 -translate-y-1/2 w-10 h-10 md:w-9 md:h-9 bg-gradient-to-br from-primary-600 to-blue-600 rounded-full border-4 border-white shadow-lg flex items-center justify-center z-10 text-white font-bold text-sm">
+            {{ i + 1 }}
+          </div>
+
+          <div
+            class="group bg-white rounded-2xl p-5 shadow-sm hover:shadow-md transition-all duration-300 border border-slate-200 hover:border-primary-200 hover:-translate-y-1">
+
+            <div class="block md:flex md:items-start md:gap-5">
+
+              <div class="float-left mr-4 mb-1 md:float-none md:mr-0 md:mb-0 flex-shrink-0">
+                <div
+                  class="w-12 h-12 bg-gradient-to-br from-primary-50 to-primary-100 rounded-xl flex items-center justify-center text-primary-600 group-hover:scale-110 group-hover:rotate-3 transition-all duration-300 border border-primary-200/50">
+                  <lucide-icon [name]="step.icon" class="w-6 h-6"></lucide-icon>
+                </div>
+              </div>
+
+              <div class="md:flex-1">
+                <div class="mb-2">
+                  <h3
+                    class="text-lg md:text-xl font-bold text-slate-900 group-hover:text-primary-700 transition-colors">
+                    {{ step.title }}</h3>
+                </div>
+                <p class="text-sm md:text-base text-slate-600 leading-relaxed" [innerHTML]="step.description"></p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="mt-10 bg-slate-900 rounded-3xl p-6 md:p-10 text-white shadow-2xl shadow-slate-900/20 border border-slate-800 relative overflow-hidden">
+
+      <div class="absolute top-0 right-0 w-64 h-64 bg-primary-600/20 rounded-full blur-[80px] pointer-events-none">
+      </div>
+
+      <div class="relative z-10 text-center max-w-3xl mx-auto">
+        <h3 class="text-2xl font-bold mb-3">Seamless Integration</h3>
+        <p class="text-sm md:text-base leading-relaxed opacity-90 text-slate-300 mb-8">
+          With a considered structure and support from ekLakshya's learning partners, you can set up a
+          seamless system to implement Dipstick<sup>&reg;</sup> for your institutions.
+
+          <span class="block mt-4 text-white font-medium">
+            Our platform is capable of integrating with any LMS, and we have successfully maintained seamless
+            integrations with these partners for several years:
+          </span>
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
+
+          <a href="https://www.easy-lms.com" target="_blank"
+            class="group flex items-center justify-between px-5 py-3 bg-white/5 border border-white/10 rounded-xl hover:bg-white/10 hover:border-primary-500/50 hover:shadow-lg transition-all duration-300 cursor-pointer">
+
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 bg-white rounded-lg p-1.5 flex items-center justify-center shrink-0 shadow-sm">
+                <img src="assets/images/easy-lms.png" alt="Easy LMS Logo" class="w-full h-full object-contain">
+              </div>
+
+              <div class="text-left">
+                <span class="block font-bold text-base text-white group-hover:text-primary-300 transition-colors">Easy
+                  LMS</span>
+                <span class="text-[10px] text-slate-400 uppercase tracking-wider">Official Partner</span>
+              </div>
+            </div>
+
+            <lucide-icon name="external-link"
+              class="w-4 h-4 text-slate-500 group-hover:text-white transition-colors"></lucide-icon>
+          </a>
+
+          <a href="https://ballisticlearningsystems.com/" target="_blank"
+            class="group flex items-center justify-between px-5 py-3 bg-white/5 border border-white/10 rounded-xl hover:bg-white/10 hover:border-primary-500/50 hover:shadow-lg transition-all duration-300 cursor-pointer">
+
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 bg-white rounded-lg p-1.5 flex items-center justify-center shrink-0 shadow-sm">
+                <img src="assets/images/ballistic-lms.png" alt="Ballistic Learning Logo"
+                  class="w-full h-full object-contain">
+              </div>
+
+              <div class="text-left">
+                <span
+                  class="block font-bold text-base text-white group-hover:text-primary-300 transition-colors">Ballistic
+                  Learning</span>
+                <span class="text-[10px] text-slate-400 uppercase tracking-wider">Integration Ready</span>
+              </div>
+            </div>
+
+            <lucide-icon name="external-link"
+              class="w-4 h-4 text-slate-500 group-hover:text-white transition-colors"></lucide-icon>
+          </a>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,92 @@
+<section id="about" class="py-24 bg-gradient-to-b from-white to-gray-50 pb-4 pt-3">
+  <div class="w-full max-w-7xl 2xl:max-w-[95%] mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div class="text-center mb-7 animate-fade-in">
+      <div class="inline-flex items-center gap-2 px-4 py-2 bg-primary-100 rounded-full mb-4">
+        <lucide-icon name="smartphone" class="w-5 h-5 text-primary-600"></lucide-icon>
+        <span class="text-primary-700 font-semibold text-sm">ABOUT THE PLATFORM</span>
+      </div>
+      
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-alpha-900 mb-4">
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-secondary-500">
+          Dipstick<sup class="text-primary-600">&reg;</sup>
+        </span>
+        Knowledge Platform
+      </h2>
+      
+      <p class="text-lg sm:text-xl text-alpha-600 max-w-3xl mx-auto leading-relaxed">
+        Dipstick<sup>&reg;</sup> is an advanced knowledge measurement, analysis, and visualization framework 
+        designed to transform learning outcomes through continuous formative assessment.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-7 mb-7">
+      <div
+        *ngFor="let highlight of highlights"
+        class="group bg-white rounded-2xl p-6 shadow-lg shadow-alpha-200/50 hover:shadow-2xl transition-all duration-300 border border-alpha-100 hover:border-primary-200 hover:-translate-y-1"
+      >
+        <div class="flex items-start gap-4">
+          <div class="flex-shrink-0">
+            <div class="w-14 h-14 bg-gradient-to-br from-primary-500 to-secondary-500 rounded-xl flex items-center justify-center text-white group-hover:scale-110 transition-transform shadow-lg shadow-primary-500/20">
+              <lucide-icon [name]="highlight.icon" class="w-6 h-6"></lucide-icon>
+            </div>
+          </div>
+          <p class="text-alpha-700 leading-relaxed text-lg flex-1 pt-2">{{ highlight.text }}</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-gradient-to-br from-alpha-800 to-alpha-900 rounded-3xl p-8 md:p-12 mb-7 shadow-2xl shadow-alpha-800/30 border border-alpha-700">
+      <div class="text-center mb-7">
+        <h3 class="text-3xl font-bold text-white mb-3">Platform Scale & Impact</h3>
+        <p class="text-alpha-300 text-lg">Delivering measurable insights across institutions</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div
+          *ngFor="let stat of stats"
+          class="bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 hover:bg-white/10 transition-all duration-300 text-center group"
+        >
+          <div class="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-secondary-400 to-primary-400 mb-3 group-hover:scale-110 transition-transform inline-block">
+            {{ stat.value }}
+          </div>
+          <div class="text-alpha-300 font-medium">{{ stat.label }}</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <div class="bg-gradient-to-br from-primary-600 to-blue-600 rounded-2xl p-8 text-white shadow-xl shadow-primary-500/20 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 text-center md:text-left">
+        <div class="w-14 h-14 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center mb-6 mx-auto md:mx-0 border border-white/20">
+          <lucide-icon name="zap" class="w-7 h-7 text-white"></lucide-icon>
+        </div>
+        <h3 class="text-2xl font-bold mb-3">Data-Driven</h3>
+        <p class="leading-relaxed opacity-95 text-primary-50">
+          Moves beyond simple percentages to provide deep, actionable insights into learner behavior and gaps.
+        </p>
+      </div>
+
+      <div class="bg-gradient-to-br from-alpha-800 to-alpha-900 rounded-2xl p-8 text-white shadow-xl shadow-alpha-800/20 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 text-center md:text-left border border-alpha-700">
+        <div class="w-14 h-14 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center mb-6 mx-auto md:mx-0 border border-white/10">
+          <lucide-icon name="target" class="w-7 h-7 text-white"></lucide-icon>
+        </div>
+        <h3 class="text-2xl font-bold mb-3">Precision</h3>
+        <p class="leading-relaxed opacity-95 text-alpha-300">
+          Identifies exact learning levels (Remembering to Creating) using integrated Bloom's Taxonomy analysis.
+        </p>
+      </div>
+
+      <div class="bg-gradient-to-br from-blue-500 to-blue-400 rounded-2xl p-8 text-white shadow-xl shadow-secondary-500/20 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 text-center md:text-left">
+        <div class="w-14 h-14 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center mb-6 mx-auto md:mx-0 border border-white/20">
+          <lucide-icon name="smartphone" class="w-7 h-7 text-white"></lucide-icon>
+        </div>
+        <h3 class="text-2xl font-bold mb-3">Accessibility</h3>
+        <p class="leading-relaxed opacity-95 text-blue-50">
+          Seamlessly accessible via mobile app and web, empowering learners to track progress anytime, anywhere.
+        </p>
+      </div>
+      
+    </div>
+  </div>
+</section>

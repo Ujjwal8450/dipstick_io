@@ -1,0 +1,106 @@
+<section id="case-study-1" class="py-24 bg-gradient-to-b from-alpha-50 to-white pb-0 pt-3">
+  <div class="w-full max-w-7xl 2xl:max-w-[95%] mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-8 animate-fade-in">
+      <div class="inline-flex items-center gap-2 px-4 py-2 bg-primary-100 rounded-full mb-4">
+        <lucide-icon name="award" class="w-5 h-5 text-primary-600"></lucide-icon>
+        <span class="text-primary-700 font-semibold text-sm">SUCCESS STORY</span>
+      </div>
+
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-alpha-900 mb-2">
+        A Dipstick<sup>&reg;</sup> platform<br />
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-secondary-500">
+          case study
+        </span>
+      </h2>
+      <p class="text-lg sm:text-xl text-alpha-600 max-w-3xl mx-auto leading-relaxed">
+        KLE Technological University, Hubli
+      </p>
+    </div>
+
+    <div
+      class="bg-gradient-to-br from-primary-600 to-blue-600 rounded-3xl p-8 md:p-6 mb-7 text-white shadow-2xl shadow-primary-500/20">
+      <div class="flex items-center gap-4 mb-5">
+        <div
+          class="w-16 h-16 bg-white p-2 rounded-xl shadow-sm border border-alpha-100 flex items-center justify-center overflow-hidden">
+          <img src="assets/images/KLE-logo.png" alt="KLE Society Logo" class="w-full h-full object-contain" />
+        </div>
+        <div>
+          <h3 class="text-3xl font-bold">KLE Technological University</h3>
+          <p class="text-primary-100 text-lg">Hubli, Karnataka</p>
+        </div>
+      </div>
+      <p class="text-xl leading-relaxed opacity-95 text-primary-50">
+        For the last two years, KLE Tech University, Hubli, has been using the Dipstick<sup>&reg;</sup> platform
+        for knowledge analysis with remarkable results.
+      </p>
+    </div>
+
+    <div class="mb-7">
+      <h3 class="text-2xl font-bold text-alpha-900 mb-6 text-center">The platform has analysed:</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+        <div *ngFor="let stat of stats; let i = index"
+          class="group bg-white rounded-2xl p-4 shadow-lg shadow-alpha-200/50 hover:shadow-2xl transition-all duration-300 border border-alpha-100 hover:border-primary-200 text-center hover:-translate-y-2"
+          [style.animation-delay]="i * 100 + 'ms'">
+          <div
+            class="w-16 h-16 bg-gradient-to-br from-primary-500 to-secondary-500 rounded-2xl flex items-center justify-center text-white mb-2 mx-auto group-hover:scale-110 transition-transform shadow-lg shadow-primary-500/20">
+            <lucide-icon [name]="stat.icon" class="w-8 h-8"></lucide-icon>
+          </div>
+          <div
+            class="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-secondary-600 mb-1">
+            {{ stat.value }}
+          </div>
+          <div class="text-alpha-600 font-medium">{{ stat.label }}</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="space-y-7">
+      <div *ngFor="let testimonial of testimonials"
+        class="bg-white rounded-3xl p-8 md:p-8 shadow-xl shadow-alpha-200/50 border border-alpha-100 hover:border-primary-200 transition-all duration-300">
+        <div class="flex items-start gap-6">
+          <div class="flex-shrink-0">
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-primary-500 to-blue-500 rounded-2xl flex items-center justify-center shadow-lg shadow-primary-500/20">
+              <lucide-icon name="quote" class="w-8 h-8 text-white"></lucide-icon>
+            </div>
+          </div>
+          <div class="flex-1">
+            <blockquote class="text-lg text-alpha-700 leading-relaxed mb-4 italic relative">
+              "<span [innerHTML]="testimonial.quote"></span>"
+            </blockquote>
+            <div class="border-t border-alpha-100 pt-4">
+              <div class="font-bold text-alpha-900 text-lg">{{ testimonial.name }}</div>
+              <div class="text-primary-600 font-medium">{{ testimonial.title }}</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="mt-7 bg-alpha-900 rounded-3xl p-8 md:p-8 text-white shadow-2xl shadow-alpha-800/30 text-center border border-alpha-800">
+      <h3 class="text-2xl md:text-3xl font-bold mb-3">Proven Results</h3>
+      <p class="text-lg leading-relaxed opacity-90 max-w-3xl mx-auto text-alpha-300">
+        The success at KLE Technological University demonstrates the powerful impact of the Dipstick<sup>&reg;</sup> platform in
+        enhancing learning outcomes and providing actionable insights for continuous improvement.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="case-study-2" class="relative py-24 bg-alpha-900 hidden"> 
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center animate-fade-in">
+    <div class="inline-flex items-center gap-2 px-4 py-2 bg-alpha-800 rounded-full mb-6 border border-alpha-700">
+      <lucide-icon name="lock" class="w-4 h-4 text-alpha-400"></lucide-icon>
+      <span class="text-alpha-300 font-semibold text-xs tracking-wider uppercase">Coming Soon</span>
+    </div>
+
+    <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">
+      Next Success Story
+    </h2>
+    <p class="text-lg text-alpha-400 max-w-2xl mx-auto">
+      We are currently analyzing data for our next major case study. Stay tuned for more insights.
+    </p>
+  </div>
+</section>
